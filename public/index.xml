@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Quartz 4</title>
+      <link>https://quartz.jzhao.xyz</link>
+      <description>Last 10 notes on Quartz 4</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Troubleshooting-Template</title>
+    <link>https://quartz.jzhao.xyz/98-Templates/Troubleshooting-Template</link>
+    <guid>https://quartz.jzhao.xyz/98-Templates/Troubleshooting-Template</guid>
+    <description><![CDATA[ Troubleshooting: [Issue Title] Date: {{date:YYYY-MM-DD}} Status: 🔴 Open / 🟡 In Progress / 🟢 Resolved Priority: High / Medium / Low System: AIDAN / VPS / Obsidian / Other: ___ 🎯 Problem Statement What’s broken / not working: Expected behavior: Actual behavior: Impact: AIDAN completely down Featur... ]]></description>
+    <pubDate>Thu, 05 Mar 2026 04:52:43 GMT</pubDate>
+  </item><item>
+    <title>Daily-Note-Template</title>
+    <link>https://quartz.jzhao.xyz/98-Templates/Daily-Note-Template</link>
+    <guid>https://quartz.jzhao.xyz/98-Templates/Daily-Note-Template</guid>
+    <description><![CDATA[ {{date:dddd, MMMM DD, YYYY}} 🎯 Today’s Focus Top 3 Priorities (BEING over DOING): 1. 2. 3. ]]></description>
+    <pubDate>Thu, 05 Mar 2026 04:52:43 GMT</pubDate>
+  </item><item>
+    <title>Index</title>
+    <link>https://quartz.jzhao.xyz/00-START-HERE/Index</link>
+    <guid>https://quartz.jzhao.xyz/00-START-HERE/Index</guid>
+    <description><![CDATA[ 🎯 DANvinci Knowledge Base RenAIssance Man • SuperhumAIn • Tiger Energy 🚀 Quick Access Active Projects 🤖 AIDAN - AI DAN Assistant 💼 AAA Product Launch 🎨 DANvinci Branding Quick Reference ⚡ Linux Commands 📝 Micro Editor 🔄 OpenRouter Core Philosophy 🧠 SuperhumAIn Concept ⚖️ Being vs Doing 🗺️ A... ]]></description>
+    <pubDate>Mon, 02 Mar 2026 21:33:32 GMT</pubDate>
+  </item><item>
+    <title>AIDAN-Complete-Setup-Guide</title>
+    <link>https://quartz.jzhao.xyz/01-AIDAN/AIDAN-Complete-Setup-Guide</link>
+    <guid>https://quartz.jzhao.xyz/01-AIDAN/AIDAN-Complete-Setup-Guide</guid>
+    <description><![CDATA[ AIDAN Complete Setup Guide Your Journey from Zero to SuperhumAIn AI Assistant 📖 Table of Contents Overview Prerequisites Phase 1: VPS Setup Phase 2: Security Hardening Phase 3: OpenClaw Installation Phase 4: Model Configuration Phase 5: Telegram Integration Phase 6: Voice Setup Troubleshooting Next... ]]></description>
+    <pubDate>Mon, 02 Mar 2026 21:33:32 GMT</pubDate>
+  </item><item>
+    <title>AIDAN-Heros-Journey</title>
+    <link>https://quartz.jzhao.xyz/01-AIDAN/AIDAN-Heros-Journey</link>
+    <guid>https://quartz.jzhao.xyz/01-AIDAN/AIDAN-Heros-Journey</guid>
+    <description><![CDATA[ AIDAN’s Hero’s Journey The mythic 12-step transformation from idea to reality - documented February 13-16, 2026 🗺️ Joseph Campbell’s Monomyth Applied Every hero’s journey follows the same pattern - AIDAN’s was no different. ]]></description>
+    <pubDate>Mon, 02 Mar 2026 21:33:32 GMT</pubDate>
+  </item><item>
+    <title>Heros-Journey</title>
+    <link>https://quartz.jzhao.xyz/01-AIDAN/Heros-Journey</link>
+    <guid>https://quartz.jzhao.xyz/01-AIDAN/Heros-Journey</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Mon, 02 Mar 2026 21:33:32 GMT</pubDate>
+  </item><item>
+    <title>OpenRouter-Setup</title>
+    <link>https://quartz.jzhao.xyz/02-AI-ML/OpenRouter-Setup</link>
+    <guid>https://quartz.jzhao.xyz/02-AI-ML/OpenRouter-Setup</guid>
+    <description><![CDATA[ OpenRouter Setup Guide Flexible AI model access through a single API - your gateway to 200+ models 🎯 What is OpenRouter? OpenRouter is a unified API for accessing multiple AI models: ✅ One API key → 200+ models (Claude, GPT, Gemini, Llama, etc.) ✅ Cost optimization → Switch models based on task com... ]]></description>
+    <pubDate>Mon, 02 Mar 2026 21:33:32 GMT</pubDate>
+  </item><item>
+    <title>Linux-Commands-Cheatsheet</title>
+    <link>https://quartz.jzhao.xyz/04-Infrastructure/Linux-Commands-Cheatsheet</link>
+    <guid>https://quartz.jzhao.xyz/04-Infrastructure/Linux-Commands-Cheatsheet</guid>
+    <description><![CDATA[ Linux Commands Cheatsheet Quick reference for terminal operations on your VPS 📁 File &amp; Directory Operations Navigation pwd # Print working directory (where am I?) ls # List files in current directory ls -la # List all files (including hidden) with details cd /path/to/directory # Change director... ]]></description>
+    <pubDate>Mon, 02 Mar 2026 21:33:32 GMT</pubDate>
+  </item><item>
+    <title>Micro-Editor-Guide</title>
+    <link>https://quartz.jzhao.xyz/04-Infrastructure/Micro-Editor-Guide</link>
+    <guid>https://quartz.jzhao.xyz/04-Infrastructure/Micro-Editor-Guide</guid>
+    <description><![CDATA[ Micro Editor Guide Modern, intuitive terminal text editor - your Nano replacement 🎯 Why Micro? Advantages over Nano: ✅ Familiar shortcuts (Ctrl+S, Ctrl+C, Ctrl+V work as expected) ✅ Mouse support (click to position cursor) ✅ Syntax highlighting (automatic for code files) ✅ Multiple cursors (advance... ]]></description>
+    <pubDate>Mon, 02 Mar 2026 21:33:32 GMT</pubDate>
+  </item><item>
+    <title>Being-vs-Doing</title>
+    <link>https://quartz.jzhao.xyz/07-Philosophy/Being-vs-Doing</link>
+    <guid>https://quartz.jzhao.xyz/07-Philosophy/Being-vs-Doing</guid>
+    <description><![CDATA[ Being vs Doing The fundamental distinction that defines SuperhumAIn collaboration 🎯 The Core Distinction Two modes of human existence: DOING (Execution Mode) What: Tasks, actions, outputs Focus: Achieving, completing, producing Measure: Quantity, speed, efficiency Nature: External, visible, measura... ]]></description>
+    <pubDate>Mon, 02 Mar 2026 21:33:32 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
